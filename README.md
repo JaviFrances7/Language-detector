@@ -26,3 +26,14 @@ Aplicación de escritorio desarrollada en Python que detecta automáticamente el
 ```bash
 pip install langdetect
 python main.py
+```
+
+---
+
+**👤 Autor**
+
+Proyecto desarrollado por Javier Frances
+
+GitHub: JaviFrances7
+
+LinkedIn: https://es.linkedin.com/in/javier-frances-sanz
